@@ -63,3 +63,30 @@
   Hvordan bruke flex for å plassere innhold?
 
 [] Kodeforståelse til prosjektstruktur
+  [] Kombinere to språk for et prosjekt
+  [] sette opp navigasjon og dele opp innholdet
+  [] egenskapen class for å sette opp separert styling
+[] Analaysere nettsider for inspirasjon
+  [] så på ulike nettsider og fant fellestrekk
+[] Introduksjon til design og Figma
+  [] Design prinsipp: luft, kontrast, hirearki og blikkfang
+    [] Figma wireframes for å planlegge nettsider før kode
+[] Responsive nettsider
+  [] ulike målenheter
+  [] media query for ulike skjermstørrelser
+[] Introduksjon JavaScript
+  [] datatyper og variabler
+  [] logge til console
+  [] sette opp funksjoner
+[] bruker reisen: hvem, hva og hvorfor?
+  [] hvorfor lager vi nettsidene vi lager?
+  [] hvem lager vi nettsidene til?
+  [] hva lager vi nettsidene om?
+[] personliggjøre nettsider
+[] CSS hirearki og global styling
+[] bevegelige effekter i CSS
+[] Plasseringsmetoden i grid
+[] INteratktivitet på nettsider
+[] HTML form og datahenting
+[] JS conditions og operators
+[] Koble HTML, CSS og JS
